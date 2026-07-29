@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi 👋 I'm Rakesh Kumar
 
-<!--
-**Airk54321/Airk54321** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Founder of PahaliKhabar.com
 
-Here are some ideas to get you started:
+I'm a News Publisher, PHP & WordPress Developer, SEO Enthusiast and AI Automation Learner from India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+- Founder of PahaliKhabar.com
+- Building SEO Tools & Web Applications
+- WordPress & PHP Developer
+- Passionate about AI Automation
+- Google Discover & News SEO
+
+---
+
+## Tech Stack
+
+HTML • CSS • JavaScript • PHP • WordPress • Bootstrap • MySQL • Git • GitHub • SEO
+
+---
+
+## Current Projects
+
+- PahaliKhabar News Website
+- PahaliKhabar Tools
+- SEO Utilities
+- AI Automation
+
+---
+
+## Website
+
+🌐 https://pahalikhabar.com
+
+---
+
+## Connect With Me
+
+- Website: https://pahalikhabar.com
+
+---
+
+⭐ Thanks for visiting my profile!
