@@ -2,7 +2,7 @@
 
 ## Founder & Editor of [Pahali Khabar](https://pahalikhabar.com)
 
-Hindi news from Jhunjhunu, Sikar & Churu (Shekhawati), Rajasthan.
+Hindi news from India and the world — politics, sports, entertainment, business and technology, plus local coverage of Jhunjhunu, Sikar & Churu (Shekhawati), Rajasthan.
 
 I'm a News Publisher, PHP & WordPress Developer, SEO Enthusiast and AI Automation Learner from India.
 
@@ -26,7 +26,7 @@ HTML • CSS • JavaScript • PHP • WordPress • Bootstrap • MySQL • Gi
 
 ## Current Projects
 
-- **PahaliKhabar News Website** — daily Hindi news for Jhunjhunu, Sikar, Churu and Rajasthan
+- **PahaliKhabar News Website** — daily Hindi news from India and the world, plus Jhunjhunu, Sikar, Churu and Rajasthan
 - **PahaliKhabar Tools**
 - **SEO Utilities**
 - **AI Automation**
